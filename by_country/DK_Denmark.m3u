@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DR1.dk@SD" tvg-name="DR1 [Geo-blocked]" tvg-logo="https://i.imgur.com/wEq8UnG.png" tvg-country="DK" tvg-language="dan" group-title="General",DR1 [Geo-blocked]
+https://drlive01texthls.akamaized.net/hls/live/2014186/drlive01text/master.m3u8
+#EXTINF:-1 tvg-id="DRTV.dk@SD" tvg-name="DRTV" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png" tvg-country="DK" tvg-language="dan" group-title="General",DRTV
+https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
+#EXTINF:-1 tvg-id="KanalHovedstaden.dk@SD" tvg-name="Kanal Hovedstaden" tvg-logo="https://i.imgur.com/MCXYDwH.png" tvg-country="DK" tvg-language="dan" group-title="General",Kanal Hovedstaden
+http://khkbh.dk:8080/hls/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TVMidtvest.dk@SD" tvg-name="TV/Midt-Vest" tvg-logo="https://i.imgur.com/OU7xIVa.png" tvg-country="DK" tvg-language="dan" group-title="General",TV/Midt-Vest
+http://grevsen.dk/live/catchuptv/catchuptv/13.m3u8
+#EXTINF:-1 tvg-id="TVMarineret.dk@SD" tvg-name="TVMarineret" tvg-logo="https://i.imgur.com/r1Caske.jpg" tvg-country="DK" tvg-language="dan" group-title="General",TVMarineret
+http://sdream.info:8080/hls/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TV2News.dk@SD" tvg-name="TV 2 News" tvg-logo="https://i.imgur.com/7oFcuJd.png" tvg-country="DK" tvg-language="dan" group-title="News",TV 2 News
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566
+#EXTINF:-1 tvg-id="TV2Sport.dk@SD" tvg-name="TV 2 Sport" tvg-logo="https://i.imgur.com/76Zzs5R.png" tvg-country="DK" tvg-language="dan" group-title="Sports",TV 2 Sport
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942
+#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" tvg-name="DR Ramasjang [Geo-blocked]" tvg-logo="https://i.imgur.com/YD0z2mN.png" tvg-country="DK" tvg-language="dan" group-title="Kids",DR Ramasjang [Geo-blocked]
+https://drlive03texthls.akamaized.net/hls/live/2014191/drlive03text/master.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.dk@SD" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="DK" tvg-language="dan" group-title="Entertainment",Discovery Channel
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
+#EXTINF:-1 tvg-id="Kanal4.dk@SD" tvg-name="Kanal 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Kanal_4_Logo_2024.svg/960px-Kanal_4_Logo_2024.svg.png" tvg-country="DK" tvg-language="dan" group-title="Entertainment",Kanal 4
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686
+#EXTINF:-1 tvg-id="6eren.dk@SD" tvg-name="6'eren" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/960px-6%27eren_%26_Kutonen_Logo_2024.svg.png" tvg-country="DK" tvg-language="dan" group-title="Documentary",6'eren
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057
+#EXTINF:-1 tvg-id="NationalGeographic.dk@SD" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-country="DK" tvg-language="dan" group-title="Documentary",National Geographic
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150
+#EXTINF:-1 tvg-id="DR2.dk@SD" tvg-name="DR2 [Geo-blocked]" tvg-logo="https://i.imgur.com/b79UKYN.png" tvg-country="DK" tvg-language="dan" group-title="Culture",DR2 [Geo-blocked]
+https://drlive02texthls.akamaized.net/hls/live/2014188/drlive02text/master.m3u8
+#EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk@SD" tvg-name="Folketinget TV" tvg-logo="https://i.imgur.com/RqQDUzX.png" tvg-country="DK" tvg-language="dan;eng" group-title="Legislative",Folketinget TV
+https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="Canal9.dk@SD" tvg-name="Canal 9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Canal_9_Logo_2024.svg/960px-Canal_9_Logo_2024.svg.png" tvg-country="DK" tvg-language="dan" group-title="Other",Canal 9
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497
+#EXTINF:-1 tvg-id="TV2.dk@SD" tvg-name="TV 2" tvg-logo="https://i.imgur.com/IZTe8ms.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV 2
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2646088747
+#EXTINF:-1 tvg-id="TV2Bornholm.dk@SD" tvg-name="TV 2/Bornholm" tvg-logo="https://i.imgur.com/cEOpXU6.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV 2/Bornholm
+https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
+#EXTINF:-1 tvg-id="TV2Fyn.dk@SD" tvg-name="TV 2/Fyn" tvg-logo="https://i.imgur.com/4L6AIMH.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV 2/Fyn
+https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd
+#EXTINF:-1 tvg-id="TV2Nord.dk@SD" tvg-name="TV 2/Nord" tvg-logo="https://i.imgur.com/tEJ22UW.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV 2/Nord
+http://grevsen.dk/live/catchuptv/catchuptv/14.m3u8
+#EXTINF:-1 tvg-id="TV2Ost.dk@SD" tvg-name="TV 2/Øst" tvg-logo="https://i.imgur.com/H9l6Ulw.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV 2/Øst
+http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8
+#EXTINF:-1 tvg-id="TV2Ostjylland.dk@SD" tvg-name="TV 2/Østjylland" tvg-logo="https://i.imgur.com/qEUXjHp.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV 2/Østjylland
+http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8
+#EXTINF:-1 tvg-id="TVSYD.dk@SD" tvg-name="TV Syd+" tvg-logo="https://i.imgur.com/k2jf591.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV Syd+
+https://cdn.jwplayer.com/live/broadcast/bcZFHqNK.m3u8
+#EXTINF:-1 tvg-id="TV3.dk@SD" tvg-name="TV3" tvg-logo="https://i.imgur.com/sCr0h4N.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV3
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646
+#EXTINF:-1 tvg-id="TV3Plus.dk@SD" tvg-name="TV3+" tvg-logo="https://i.imgur.com/pj9jZHP.png" tvg-country="DK" tvg-language="dan" group-title="Other",TV3+
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736

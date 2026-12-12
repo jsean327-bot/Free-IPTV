@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="MWD.mm@SD" tvg-name="MWD [Not 24/7]" tvg-logo="https://i.imgur.com/zyTQG9F.png" tvg-country="MM" tvg-language="mya" group-title="General",MWD [Not 24/7]
+http://203.81.84.130/hls/mwd/index.m3u8
+#EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-name="DVB TV [Geo-blocked]" tvg-logo="https://i.imgur.com/VdezHOv.png" tvg-country="MM" tvg-language="mya" group-title="News",DVB TV [Geo-blocked]
+https://live-stream.dvb.no/hls/stream_src/index.m3u8
+#EXTINF:-1 tvg-id="MWDMovies.mm@SD" tvg-name="MWD Movies [Not 24/7]" tvg-logo="https://i.imgur.com/5KRsqeF.png" tvg-country="MM" tvg-language="mya" group-title="Movies",MWD Movies [Not 24/7]
+http://203.81.84.130/hls/mwd_movie/index.m3u8
+#EXTINF:-1 tvg-id="5Plus.mm@SD" tvg-name="5 Plus" tvg-logo="https://i.imgur.com/4EHL2mH.png" tvg-country="MM" tvg-language="mya" group-title="Entertainment",5 Plus
+https://mmtvs.exliatycl.online/5plus/stream.m3u8
+#EXTINF:-1 tvg-id="ChannelK.mm@SD" tvg-name="Channel K" tvg-logo="https://i.imgur.com/6PqxuhF.png" tvg-country="MM" tvg-language="mya" group-title="Entertainment",Channel K
+https://mmtvs.exliatycl.online/channelk/stream.m3u8
+#EXTINF:-1 tvg-id="FortuneTV.mm@SD" tvg-name="FORTUNE TV" tvg-logo="https://i.imgur.com/MM5evnD.png" tvg-country="MM" tvg-language="mya" group-title="Entertainment",FORTUNE TV
+http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
+#EXTINF:-1 tvg-id="MEntertainmentChannel.mm@SD" tvg-name="M Entertainment Channel" tvg-logo="https://i.imgur.com/6PcdTZ2.png" tvg-country="MM" tvg-language="mya;eng" group-title="Entertainment",M Entertainment Channel
+https://mmtvs.exliatycl.online/mchannel/stream.m3u8
+#EXTINF:-1 tvg-id="MWDVariety.mm@SD" tvg-name="MWD Variety [Not 24/7]" tvg-logo="https://i.imgur.com/wb3Ku8X.png" tvg-country="MM" tvg-language="mya" group-title="Entertainment",MWD Variety [Not 24/7]
+http://203.81.84.130/hls/mwd_variety/index.m3u8
+#EXTINF:-1 tvg-id="MWDDocumentary.mm@SD" tvg-name="MWD Documentary [Geo-blocked]" tvg-logo="https://i.imgur.com/4XV7cjU.png" tvg-country="MM" tvg-language="mya" group-title="Documentary",MWD Documentary [Geo-blocked]
+http://203.81.84.130/hls/mwd_document/index.m3u8
+#EXTINF:-1 tvg-id="Channel9.mm@SD" tvg-name="Channel 9" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6e/Channel_9_Myanmar_Logo.jpg" tvg-country="MM" tvg-language="mya" group-title="Other",Channel 9
+https://mmtvs.exliatycl.online/channel9/stream.m3u8
