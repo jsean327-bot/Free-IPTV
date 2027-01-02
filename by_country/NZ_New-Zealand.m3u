@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="eden.nz@SD" tvg-name="eden [Geo-blocked]" tvg-logo="https://i.imgur.com/Aynl8eW.png" tvg-country="NZ" tvg-language="eng" group-title="General",eden [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-eden-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://sky-eden-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-eden-prod-v1/42b13924-8352-492e-8c72-de300a27efa9/1.m3u8
+#EXTINF:-1 tvg-id="Three.nz@SD" tvg-name="Three [Geo-blocked]" tvg-logo="https://i.imgur.com/kc57D8T.png" tvg-country="NZ" tvg-language="eng" group-title="General",Three [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-three-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://sky-three-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-three-prod-v1/03b4d8aa-0335-4565-b68f-acff084906c3/2.m3u8
+#EXTINF:-1 tvg-id="Firstlight.nz@SD" tvg-name="Firstlight" tvg-logo="https://i.imgur.com/gtDROeT.png" tvg-country="NZ" tvg-language="eng" group-title="Religious",Firstlight
+https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="JuiceTV.nz@SD" tvg-name="Juice TV" tvg-logo="https://i.imgur.com/WaaaW0w.png" tvg-country="NZ" tvg-language="eng" group-title="Music",Juice TV
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+#EXTINF:-1 tvg-id="HGTV.nz@SD" tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="NZ" tvg-language="eng" group-title="Lifestyle",HGTV
+https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
+#EXTINF:-1 tvg-id="ParliamentTV.nz@SD" tvg-name="Parliament TV" tvg-logo="https://i.imgur.com/2aHW4q7.png" tvg-country="NZ" tvg-language="eng" group-title="Legislative",Parliament TV
+https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
+#EXTINF:-1 tvg-id="Bravo.nz@SD" tvg-name="Bravo [Geo-blocked]" tvg-logo="https://i.imgur.com/hphQ2kw.png" tvg-country="NZ" tvg-language="eng" group-title="Other",Bravo [Geo-blocked]
+#EXTVLCOPT:http-referrer=sky-bravo-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://sky-bravo-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-bravo-prod-v1/751c01e0-26a3-4ede-b230-c6f707f9a9a0/0.m3u8
+#EXTINF:-1 tvg-id="Rush.nz@SD" tvg-name="Rush [Geo-blocked]" tvg-logo="https://i.imgur.com/q7kj4jo.png" tvg-country="NZ" tvg-language="eng" group-title="Other",Rush [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-rush-lsai-prod.fullscreen.nz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://sky-rush-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-rush-prod-v1/87d528c4-aa34-40c6-a827-29420b7e625d/0.m3u8
+#EXTINF:-1 tvg-id="SkyOpen.nz@SD" tvg-name="Sky Open [Geo-blocked]" tvg-logo="https://i.imgur.com/eYyYojh.png" tvg-country="NZ" tvg-language="eng" group-title="Other",Sky Open [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://sky-sky-open-lsai-prod.fullscreen.nz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://sky-sky-open-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-sky-open-prod-v1/8407b73a-e2fe-4f93-b8f6-c08b01739675/0.m3u8
+#EXTINF:-1 tvg-id="TeReo.nz@SD" tvg-name="Te Reo" tvg-logo="https://i.imgur.com/3CNvYUN.png" tvg-country="NZ" tvg-language="mri" group-title="Other",Te Reo
+https://i.mjh.nz/.r/te-reo.m3u8
+#EXTINF:-1 tvg-id="WairarapaTV.nz@SD" tvg-name="Wairarapa TV [Not 24/7]" tvg-logo="https://i.imgur.com/xm4KBwE.png" tvg-country="NZ" tvg-language="eng" group-title="Other",Wairarapa TV [Not 24/7]
+https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
+#EXTINF:-1 tvg-id="WhakaataMaori.nz@SD" tvg-name="Whakaata Maori" tvg-logo="https://i.imgur.com/oT3PrHZ.png" tvg-country="NZ" tvg-language="mri" group-title="Other",Whakaata Maori
+https://i.mjh.nz/.r/maori-tv.m3u8
